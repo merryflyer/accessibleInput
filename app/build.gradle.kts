@@ -136,6 +136,9 @@ dependencies {
     // AMap Location SDK (高德定位)
     implementation("com.amap.api:location:6.5.1")
 
+    // WorkManager（待传位置补传兜底）
+    implementation("androidx.work:work-runtime:2.9.0")
+
     // OCR 接口/数据（仅 api，不含实现；具体实现在独立 :ocr_module）
     implementation(project(":ocr_api"))
 
